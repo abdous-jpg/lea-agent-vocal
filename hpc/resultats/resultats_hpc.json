@@ -1,0 +1,1390 @@
+{
+  "machine": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "processeur": "arm",
+  "coeurs": 8,
+  "coeurs_perf_eff": [
+    4,
+    4
+  ],
+  "validation": [
+    {
+      "charge": 7.5,
+      "c": 10,
+      "simulation": 0.09964818710207124,
+      "erlang_b": 0.09954371305634095
+    },
+    {
+      "charge": 15.0,
+      "c": 20,
+      "simulation": 0.04552664806726852,
+      "erlang_b": 0.04559321558981184
+    },
+    {
+      "charge": 30.0,
+      "c": 30,
+      "simulation": 0.13243388531185604,
+      "erlang_b": 0.13245979049117948
+    }
+  ],
+  "versions": {
+    "python": {
+      "jours": 20,
+      "secondes": 0.8527629579766653,
+      "ms_par_jour": 42.63814789883327,
+      "acceleration": 1.0
+    },
+    "numpy": {
+      "jours": 2000,
+      "secondes": 4.375436083006207,
+      "ms_par_jour": 2.1877180415031034,
+      "acceleration": 19.489782087977893
+    },
+    "numba_1": {
+      "jours": 5000,
+      "secondes": 4.160229916975368,
+      "ms_par_jour": 0.8320459833950736,
+      "acceleration": 51.244941685618045
+    },
+    "numba_n": {
+      "jours": 20000,
+      "secondes": 3.013005249958951,
+      "ms_par_jour": 0.15065026249794755,
+      "acceleration": 283.02737208582136
+    }
+  },
+  "forte": [
+    {
+      "coeurs": 1,
+      "secondes": 31.512668667011894,
+      "acceleration": 1.0,
+      "efficacite": 1.0
+    },
+    {
+      "coeurs": 2,
+      "secondes": 15.68225304200314,
+      "acceleration": 2.0094477867822165,
+      "efficacite": 1.0047238933911082
+    },
+    {
+      "coeurs": 4,
+      "secondes": 8.41689866699744,
+      "acceleration": 3.743976245142726,
+      "efficacite": 0.9359940612856815
+    },
+    {
+      "coeurs": 6,
+      "secondes": 6.161317375022918,
+      "acceleration": 5.114599159387513,
+      "efficacite": 0.8524331932312522
+    },
+    {
+      "coeurs": 8,
+      "secondes": 5.266909875033889,
+      "acceleration": 5.983141806999143,
+      "efficacite": 0.7478927258748929
+    }
+  ],
+  "forte_dynamique": [
+    {
+      "coeurs": 1,
+      "secondes": 31.287143374967854,
+      "acceleration": 1.0072082417158121,
+      "efficacite": 1.0072082417158121
+    },
+    {
+      "coeurs": 2,
+      "secondes": 15.715507416985929,
+      "acceleration": 2.005195749069596,
+      "efficacite": 1.002597874534798
+    },
+    {
+      "coeurs": 4,
+      "secondes": 8.376626791956369,
+      "acceleration": 3.7619759659427396,
+      "efficacite": 0.9404939914856849
+    },
+    {
+      "coeurs": 6,
+      "secondes": 6.651126291952096,
+      "acceleration": 4.73794471549013,
+      "efficacite": 0.7896574525816883
+    },
+    {
+      "coeurs": 8,
+      "secondes": 5.677624083997216,
+      "acceleration": 5.550326721318619,
+      "efficacite": 0.6937908401648274
+    }
+  ],
+  "amdahl_f": 0.9571000000000001,
+  "processus": [
+    {
+      "coeurs": 1,
+      "secondes": 33.72916745900875
+    },
+    {
+      "coeurs": 2,
+      "secondes": 17.68466912501026
+    },
+    {
+      "coeurs": 4,
+      "secondes": 11.822754958004225
+    },
+    {
+      "coeurs": 8,
+      "secondes": 10.626013959001284
+    }
+  ],
+  "faible": [
+    {
+      "coeurs": 1,
+      "jours": 10000,
+      "secondes": 7.665442916040774,
+      "efficacite": 1.0
+    },
+    {
+      "coeurs": 2,
+      "jours": 20000,
+      "secondes": 7.701262416958343,
+      "efficacite": 0.9953488793163711
+    },
+    {
+      "coeurs": 4,
+      "jours": 40000,
+      "secondes": 8.595198625000194,
+      "efficacite": 0.8918284789539231
+    },
+    {
+      "coeurs": 6,
+      "jours": 60000,
+      "secondes": 9.597292334015947,
+      "efficacite": 0.7987089117700348
+    },
+    {
+      "coeurs": 8,
+      "jours": 80000,
+      "secondes": 10.778171166020911,
+      "efficacite": 0.7112007035299946
+    }
+  ],
+  "dimensionnement": {
+    "Creator": {
+      "limite": 10,
+      "burst": false,
+      "n_max": 40,
+      "part_appels_burst": 0.0,
+      "courbe": [
+        {
+          "restaurants": 10,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 20,
+          "blocage_service": 1.0768713870964963e-05,
+          "burst": 0.0,
+          "blocage": 5.436188927135498e-06
+        },
+        {
+          "restaurants": 30,
+          "blocage_service": 0.0005205207904903818,
+          "burst": 0.0,
+          "blocage": 0.00027872712342023393
+        },
+        {
+          "restaurants": 40,
+          "blocage_service": 0.004180000666291714,
+          "burst": 0.0,
+          "blocage": 0.002248698532305857
+        },
+        {
+          "restaurants": 50,
+          "blocage_service": 0.02387711172717564,
+          "burst": 0.0,
+          "blocage": 0.013394229318371064
+        },
+        {
+          "restaurants": 60,
+          "blocage_service": 0.04784432023938637,
+          "burst": 0.0,
+          "blocage": 0.027784854286657265
+        },
+        {
+          "restaurants": 70,
+          "blocage_service": 0.06816104920924944,
+          "burst": 0.0,
+          "blocage": 0.040624875310542374
+        },
+        {
+          "restaurants": 80,
+          "blocage_service": 0.10185343323933835,
+          "burst": 0.0,
+          "blocage": 0.06288182424900259
+        },
+        {
+          "restaurants": 90,
+          "blocage_service": 0.13290089027576435,
+          "burst": 0.0,
+          "blocage": 0.0844447060451447
+        },
+        {
+          "restaurants": 100,
+          "blocage_service": 0.1618618620875182,
+          "burst": 0.0,
+          "blocage": 0.10555421753183322
+        },
+        {
+          "restaurants": 110,
+          "blocage_service": 0.19884270809842425,
+          "burst": 0.0,
+          "blocage": 0.13340705895676241
+        },
+        {
+          "restaurants": 120,
+          "blocage_service": 0.23135656515678,
+          "burst": 0.0,
+          "blocage": 0.1589067353021753
+        }
+      ]
+    },
+    "Creator + burst": {
+      "limite": 10,
+      "burst": true,
+      "n_max": 190,
+      "part_appels_burst": 0.7292294308988236,
+      "courbe": [
+        {
+          "restaurants": 10,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 20,
+          "blocage_service": 0.0,
+          "burst": 7.610664497989697e-06,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 30,
+          "blocage_service": 0.0,
+          "burst": 0.0003734534563185531,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 40,
+          "blocage_service": 0.0,
+          "burst": 0.0035195944223166743,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 50,
+          "blocage_service": 0.0,
+          "burst": 0.025414387025746204,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 60,
+          "blocage_service": 0.0,
+          "burst": 0.05816335850819605,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 70,
+          "blocage_service": 0.0,
+          "burst": 0.08928080170858682,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 80,
+          "blocage_service": 0.0,
+          "burst": 0.1448101696344755,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 90,
+          "blocage_service": 0.0,
+          "burst": 0.19904419365198364,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 100,
+          "blocage_service": 1.1271534266215604e-06,
+          "burst": 0.2517703759273973,
+          "blocage": 5.68475853703876e-07
+        },
+        {
+          "restaurants": 110,
+          "blocage_service": 5.442237957092716e-06,
+          "burst": 0.31926306406321986,
+          "blocage": 2.7454072339764734e-06
+        },
+        {
+          "restaurants": 120,
+          "blocage_service": 1.849967045502291e-05,
+          "burst": 0.3782901292799915,
+          "blocage": 9.33235391069918e-06
+        },
+        {
+          "restaurants": 130,
+          "blocage_service": 8.976673554518952e-05,
+          "burst": 0.4455575389876048,
+          "blocage": 4.528185495310435e-05
+        },
+        {
+          "restaurants": 140,
+          "blocage_service": 0.00024114937721771303,
+          "burst": 0.5001546934060201,
+          "blocage": 0.00012176128780341156
+        },
+        {
+          "restaurants": 150,
+          "blocage_service": 0.0006870821868561697,
+          "burst": 0.5578710418977021,
+          "blocage": 0.0003473957675386804
+        },
+        {
+          "restaurants": 160,
+          "blocage_service": 0.0012312189090741305,
+          "burst": 0.5946700496462466,
+          "blocage": 0.0006224929429226697
+        },
+        {
+          "restaurants": 170,
+          "blocage_service": 0.0033120889091961822,
+          "burst": 0.6570527658684013,
+          "blocage": 0.0016792700651097419
+        },
+        {
+          "restaurants": 180,
+          "blocage_service": 0.006066800524369533,
+          "burst": 0.6957300544692294,
+          "blocage": 0.0030792561568239005
+        },
+        {
+          "restaurants": 190,
+          "blocage_service": 0.009887561419737461,
+          "burst": 0.7292294308988236,
+          "blocage": 0.005032489786567831
+        },
+        {
+          "restaurants": 200,
+          "blocage_service": 0.01384892747401385,
+          "burst": 0.7523545976597941,
+          "blocage": 0.00706407116908667
+        },
+        {
+          "restaurants": 220,
+          "blocage_service": 0.02462173952616821,
+          "burst": 0.7908878011127226,
+          "blocage": 0.012648818985808849
+        },
+        {
+          "restaurants": 240,
+          "blocage_service": 0.0419479956896884,
+          "burst": 0.8244066719534703,
+          "blocage": 0.021862642119155052
+        },
+        {
+          "restaurants": 260,
+          "blocage_service": 0.06250018595890541,
+          "burst": 0.845079929223796,
+          "blocage": 0.0332439968093656
+        },
+        {
+          "restaurants": 280,
+          "blocage_service": 0.08075083119304145,
+          "burst": 0.854794139070748,
+          "blocage": 0.043863226195217354
+        },
+        {
+          "restaurants": 300,
+          "blocage_service": 0.10647582925032793,
+          "burst": 0.8601261902666969,
+          "blocage": 0.059832420405698875
+        },
+        {
+          "restaurants": 320,
+          "blocage_service": 0.12698747215496986,
+          "burst": 0.8591504084910639,
+          "blocage": 0.07334229265247963
+        },
+        {
+          "restaurants": 340,
+          "blocage_service": 0.14479574486618033,
+          "burst": 0.8554170398915967,
+          "blocage": 0.08561676723245168
+        },
+        {
+          "restaurants": 360,
+          "blocage_service": 0.16882413796514634,
+          "burst": 0.8472692871426615,
+          "blocage": 0.10291299260809074
+        },
+        {
+          "restaurants": 380,
+          "blocage_service": 0.1921607180979437,
+          "burst": 0.8365805041968135,
+          "blocage": 0.12030626610405626
+        },
+        {
+          "restaurants": 400,
+          "blocage_service": 0.21327803937178177,
+          "burst": 0.8251886100266498,
+          "blocage": 0.13648926021288016
+        }
+      ]
+    },
+    "Pro": {
+      "limite": 20,
+      "burst": false,
+      "n_max": 110,
+      "part_appels_burst": 0.0,
+      "courbe": [
+        {
+          "restaurants": 10,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 20,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 30,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 40,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 50,
+          "blocage_service": 5.533513725880797e-06,
+          "burst": 0.0,
+          "blocage": 2.794248319259636e-06
+        },
+        {
+          "restaurants": 60,
+          "blocage_service": 2.9483927212855454e-05,
+          "burst": 0.0,
+          "blocage": 1.5174369556012537e-05
+        },
+        {
+          "restaurants": 70,
+          "blocage_service": 9.570039949715681e-05,
+          "burst": 0.0,
+          "blocage": 4.935077480716447e-05
+        },
+        {
+          "restaurants": 80,
+          "blocage_service": 0.0004283373063170441,
+          "burst": 0.0,
+          "blocage": 0.00021887284381600562
+        },
+        {
+          "restaurants": 90,
+          "blocage_service": 0.0012187031622398585,
+          "burst": 0.0,
+          "blocage": 0.0006224719820486845
+        },
+        {
+          "restaurants": 100,
+          "blocage_service": 0.0026578277799736397,
+          "burst": 0.0,
+          "blocage": 0.00136055220986461
+        },
+        {
+          "restaurants": 110,
+          "blocage_service": 0.006092245253092977,
+          "burst": 0.0,
+          "blocage": 0.003131994890110786
+        },
+        {
+          "restaurants": 120,
+          "blocage_service": 0.010974380778403422,
+          "burst": 0.0,
+          "blocage": 0.005675178406135184
+        },
+        {
+          "restaurants": 130,
+          "blocage_service": 0.019586356029786495,
+          "burst": 0.0,
+          "blocage": 0.01022284893466841
+        },
+        {
+          "restaurants": 140,
+          "blocage_service": 0.029410075984753377,
+          "burst": 0.0,
+          "blocage": 0.015526045803525502
+        },
+        {
+          "restaurants": 150,
+          "blocage_service": 0.042727505975784126,
+          "burst": 0.0,
+          "blocage": 0.022929868246753603
+        },
+        {
+          "restaurants": 160,
+          "blocage_service": 0.05317029452498374,
+          "burst": 0.0,
+          "blocage": 0.02889319638488589
+        },
+        {
+          "restaurants": 170,
+          "blocage_service": 0.07541257383673697,
+          "burst": 0.0,
+          "blocage": 0.042132881587666406
+        },
+        {
+          "restaurants": 180,
+          "blocage_service": 0.09281677430792126,
+          "burst": 0.0,
+          "blocage": 0.052976774598899566
+        },
+        {
+          "restaurants": 190,
+          "blocage_service": 0.1105585955417286,
+          "burst": 0.0,
+          "blocage": 0.06454780778228268
+        },
+        {
+          "restaurants": 200,
+          "blocage_service": 0.12502058308952174,
+          "burst": 0.0,
+          "blocage": 0.0743081792966029
+        },
+        {
+          "restaurants": 220,
+          "blocage_service": 0.15538937219774943,
+          "burst": 0.0,
+          "blocage": 0.09565305560019756
+        },
+        {
+          "restaurants": 240,
+          "blocage_service": 0.1928958480106432,
+          "burst": 0.0,
+          "blocage": 0.123392456789794
+        },
+        {
+          "restaurants": 260,
+          "blocage_service": 0.22990712255903256,
+          "burst": 0.0,
+          "blocage": 0.1519729449531203
+        }
+      ]
+    },
+    "Pro + burst": {
+      "limite": 20,
+      "burst": true,
+      "n_max": 440,
+      "part_appels_burst": 0.8081362023135343,
+      "courbe": [
+        {
+          "restaurants": 10,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 20,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 30,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 40,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 50,
+          "blocage_service": 0.0,
+          "burst": 3.842091438982e-06,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 60,
+          "blocage_service": 0.0,
+          "burst": 2.101066553909428e-05,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 70,
+          "blocage_service": 0.0,
+          "burst": 8.242629409281725e-05,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 80,
+          "blocage_service": 0.0,
+          "burst": 0.0003886998357193147,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 90,
+          "blocage_service": 0.0,
+          "burst": 0.0011970297305753735,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 100,
+          "blocage_service": 0.0,
+          "burst": 0.002783826255587881,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 110,
+          "blocage_service": 0.0,
+          "burst": 0.00699993050687939,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 120,
+          "blocage_service": 0.0,
+          "burst": 0.01376079310456096,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 130,
+          "blocage_service": 0.0,
+          "burst": 0.027102419888369377,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 140,
+          "blocage_service": 0.0,
+          "burst": 0.04352629309746843,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 150,
+          "blocage_service": 0.0,
+          "burst": 0.06796898678273322,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 160,
+          "blocage_service": 0.0,
+          "burst": 0.08805662619512529,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 170,
+          "blocage_service": 0.0,
+          "burst": 0.13259084447966585,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 180,
+          "blocage_service": 0.0,
+          "burst": 0.16744115368754534,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 190,
+          "blocage_service": 0.0,
+          "burst": 0.2030880848725112,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 200,
+          "blocage_service": 0.0,
+          "burst": 0.23191943106867133,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 220,
+          "blocage_service": 0.0,
+          "burst": 0.2914444867298866,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 240,
+          "blocage_service": 0.0,
+          "burst": 0.36356596125208085,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 260,
+          "blocage_service": 2.8336595111568967e-07,
+          "burst": 0.43314763719109495,
+          "blocage": 1.4298800752431494e-07
+        },
+        {
+          "restaurants": 280,
+          "blocage_service": 2.393740209768774e-06,
+          "burst": 0.4875023276428686,
+          "blocage": 1.2078579210148153e-06
+        },
+        {
+          "restaurants": 300,
+          "blocage_service": 1.7551635253944546e-05,
+          "burst": 0.5567403879751013,
+          "blocage": 8.85445791305876e-06
+        },
+        {
+          "restaurants": 320,
+          "blocage_service": 6.14047578028358e-05,
+          "burst": 0.6050765007127458,
+          "blocage": 3.097750933460485e-05
+        },
+        {
+          "restaurants": 340,
+          "blocage_service": 0.00016149752978419023,
+          "burst": 0.6428418943910358,
+          "blocage": 8.147652187937392e-05
+        },
+        {
+          "restaurants": 360,
+          "blocage_service": 0.0005177389635536553,
+          "burst": 0.6876856206398672,
+          "blocage": 0.0002612290258232668
+        },
+        {
+          "restaurants": 380,
+          "blocage_service": 0.001292544744303825,
+          "burst": 0.7250500608721695,
+          "blocage": 0.0006522853398310089
+        },
+        {
+          "restaurants": 400,
+          "blocage_service": 0.0026454700417922177,
+          "burst": 0.7544300894916982,
+          "blocage": 0.0013350762783739909
+        },
+        {
+          "restaurants": 420,
+          "blocage_service": 0.005378402222174212,
+          "burst": 0.7837572822666955,
+          "blocage": 0.002714502622496655
+        },
+        {
+          "restaurants": 440,
+          "blocage_service": 0.009510471231328019,
+          "burst": 0.8081362023135343,
+          "blocage": 0.004800637026487132
+        },
+        {
+          "restaurants": 460,
+          "blocage_service": 0.014065635159491233,
+          "burst": 0.8247548236759125,
+          "blocage": 0.007102821617872398
+        },
+        {
+          "restaurants": 480,
+          "blocage_service": 0.020478626091188345,
+          "burst": 0.8406925000071268,
+          "blocage": 0.01034911023878688
+        },
+        {
+          "restaurants": 500,
+          "blocage_service": 0.027349724590222994,
+          "burst": 0.8527308161793529,
+          "blocage": 0.013836206592039397
+        },
+        {
+          "restaurants": 520,
+          "blocage_service": 0.03762699203817453,
+          "burst": 0.8654692965498298,
+          "blocage": 0.019082997303233717
+        },
+        {
+          "restaurants": 540,
+          "blocage_service": 0.04793192053289497,
+          "burst": 0.874139153363954,
+          "blocage": 0.024399394396101483
+        },
+        {
+          "restaurants": 560,
+          "blocage_service": 0.0564395137336906,
+          "burst": 0.879310109361501,
+          "blocage": 0.028847536119701818
+        },
+        {
+          "restaurants": 580,
+          "blocage_service": 0.06949688037232367,
+          "burst": 0.8843891021568322,
+          "blocage": 0.035812711930257354
+        },
+        {
+          "restaurants": 600,
+          "blocage_service": 0.0797611904581537,
+          "burst": 0.886711793944082,
+          "blocage": 0.04143869334937825
+        },
+        {
+          "restaurants": 620,
+          "blocage_service": 0.09157907126511201,
+          "burst": 0.8877412101765563,
+          "blocage": 0.04813457384812576
+        },
+        {
+          "restaurants": 640,
+          "blocage_service": 0.10238860125940723,
+          "burst": 0.887324420551314,
+          "blocage": 0.0545150292939405
+        },
+        {
+          "restaurants": 660,
+          "blocage_service": 0.11085450319908484,
+          "burst": 0.8861512349479311,
+          "blocage": 0.05967341000857563
+        },
+        {
+          "restaurants": 680,
+          "blocage_service": 0.12125180485887849,
+          "burst": 0.8838394316108983,
+          "blocage": 0.0662345816113855
+        },
+        {
+          "restaurants": 700,
+          "blocage_service": 0.1325380079419483,
+          "burst": 0.8803130231285679,
+          "blocage": 0.07364217539787779
+        },
+        {
+          "restaurants": 720,
+          "blocage_service": 0.14411492444126645,
+          "burst": 0.8757207674837066,
+          "blocage": 0.08155607586223211
+        },
+        {
+          "restaurants": 740,
+          "blocage_service": 0.15491682134908888,
+          "burst": 0.8706565264071391,
+          "blocage": 0.08918942316966115
+        },
+        {
+          "restaurants": 760,
+          "blocage_service": 0.166644969276695,
+          "burst": 0.8646020845750375,
+          "blocage": 0.0977119664492528
+        },
+        {
+          "restaurants": 780,
+          "blocage_service": 0.17752435745713852,
+          "burst": 0.8582666027521906,
+          "blocage": 0.10586042560298134
+        },
+        {
+          "restaurants": 800,
+          "blocage_service": 0.18877154605811935,
+          "burst": 0.8513587189456457,
+          "blocage": 0.11444505319666128
+        }
+      ]
+    },
+    "Scale": {
+      "limite": 30,
+      "burst": false,
+      "n_max": 190,
+      "part_appels_burst": 0.0,
+      "courbe": [
+        {
+          "restaurants": 10,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 20,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 30,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 40,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 50,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 60,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 70,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 80,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 90,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 100,
+          "blocage_service": 1.1271534266215604e-06,
+          "burst": 0.0,
+          "blocage": 5.68475853703876e-07
+        },
+        {
+          "restaurants": 110,
+          "blocage_service": 5.442237957092716e-06,
+          "burst": 0.0,
+          "blocage": 2.7454072339764734e-06
+        },
+        {
+          "restaurants": 120,
+          "blocage_service": 1.849967045502291e-05,
+          "burst": 0.0,
+          "blocage": 9.33235391069918e-06
+        },
+        {
+          "restaurants": 130,
+          "blocage_service": 8.976673554518952e-05,
+          "burst": 0.0,
+          "blocage": 4.528185495310435e-05
+        },
+        {
+          "restaurants": 140,
+          "blocage_service": 0.00024114937721771303,
+          "burst": 0.0,
+          "blocage": 0.00012176128780341156
+        },
+        {
+          "restaurants": 150,
+          "blocage_service": 0.0006870821868561697,
+          "burst": 0.0,
+          "blocage": 0.0003473957675386804
+        },
+        {
+          "restaurants": 160,
+          "blocage_service": 0.0012312189090741305,
+          "burst": 0.0,
+          "blocage": 0.0006224929429226697
+        },
+        {
+          "restaurants": 170,
+          "blocage_service": 0.0033120889091961822,
+          "burst": 0.0,
+          "blocage": 0.0016792700651097419
+        },
+        {
+          "restaurants": 180,
+          "blocage_service": 0.006066800524369533,
+          "burst": 0.0,
+          "blocage": 0.0030792561568239005
+        },
+        {
+          "restaurants": 190,
+          "blocage_service": 0.009887561419737461,
+          "burst": 0.0,
+          "blocage": 0.005032489786567831
+        },
+        {
+          "restaurants": 200,
+          "blocage_service": 0.01384892747401385,
+          "burst": 0.0,
+          "blocage": 0.00706407116908667
+        },
+        {
+          "restaurants": 220,
+          "blocage_service": 0.02462173952616821,
+          "burst": 0.0,
+          "blocage": 0.012648818985808849
+        },
+        {
+          "restaurants": 240,
+          "blocage_service": 0.0419479956896884,
+          "burst": 0.0,
+          "blocage": 0.021862642119155052
+        },
+        {
+          "restaurants": 260,
+          "blocage_service": 0.06250018595890541,
+          "burst": 0.0,
+          "blocage": 0.0332439968093656
+        },
+        {
+          "restaurants": 280,
+          "blocage_service": 0.08075083119304145,
+          "burst": 0.0,
+          "blocage": 0.043863226195217354
+        },
+        {
+          "restaurants": 300,
+          "blocage_service": 0.10647582925032793,
+          "burst": 0.0,
+          "blocage": 0.059832420405698875
+        },
+        {
+          "restaurants": 320,
+          "blocage_service": 0.12698747215496986,
+          "burst": 0.0,
+          "blocage": 0.07334229265247963
+        },
+        {
+          "restaurants": 340,
+          "blocage_service": 0.14479574486618033,
+          "burst": 0.0,
+          "blocage": 0.08561676723245168
+        },
+        {
+          "restaurants": 360,
+          "blocage_service": 0.16882413796514634,
+          "burst": 0.0,
+          "blocage": 0.10291299260809074
+        },
+        {
+          "restaurants": 380,
+          "blocage_service": 0.1921607180979437,
+          "burst": 0.0,
+          "blocage": 0.12030626610405626
+        },
+        {
+          "restaurants": 400,
+          "blocage_service": 0.21327803937178177,
+          "burst": 0.0,
+          "blocage": 0.13648926021288016
+        }
+      ]
+    },
+    "Scale + burst": {
+      "limite": 30,
+      "burst": true,
+      "n_max": 700,
+      "part_appels_burst": 0.8331141364311923,
+      "courbe": [
+        {
+          "restaurants": 10,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 20,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 30,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 40,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 50,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 60,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 70,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 80,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 90,
+          "blocage_service": 0.0,
+          "burst": 0.0,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 100,
+          "blocage_service": 0.0,
+          "burst": 1.136951707407752e-06,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 110,
+          "blocage_service": 0.0,
+          "burst": 5.147638563705888e-06,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 120,
+          "blocage_service": 0.0,
+          "burst": 1.6133899981208752e-05,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 130,
+          "blocage_service": 0.0,
+          "burst": 8.665760740226678e-05,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 140,
+          "blocage_service": 0.0,
+          "burst": 0.00025227753545994453,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 150,
+          "blocage_service": 0.0,
+          "burst": 0.0007497157670992865,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 160,
+          "blocage_service": 0.0,
+          "burst": 0.0014206186715345092,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 170,
+          "blocage_service": 0.0,
+          "burst": 0.0043001960343541975,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 180,
+          "blocage_service": 0.0,
+          "burst": 0.008467545119002424,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 190,
+          "blocage_service": 0.0,
+          "burst": 0.014893050764209197,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 200,
+          "blocage_service": 0.0,
+          "burst": 0.022032995524484032,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 220,
+          "blocage_service": 0.0,
+          "burst": 0.043095958944638434,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 240,
+          "blocage_service": 0.0,
+          "burst": 0.08007080157160132,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 260,
+          "blocage_service": 0.0,
+          "burst": 0.12587641818186887,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 280,
+          "blocage_service": 0.0,
+          "burst": 0.16582124440904378,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 300,
+          "blocage_service": 0.0,
+          "burst": 0.219884425175713,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 320,
+          "blocage_service": 0.0,
+          "burst": 0.2603648554428682,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 340,
+          "blocage_service": 0.0,
+          "burst": 0.29455552800634144,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 360,
+          "blocage_service": 0.0,
+          "burst": 0.34013795015180653,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 380,
+          "blocage_service": 0.0,
+          "burst": 0.384524969432055,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 400,
+          "blocage_service": 0.0,
+          "burst": 0.4253775108342613,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 420,
+          "blocage_service": 0.0,
+          "burst": 0.47336450890412807,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 440,
+          "blocage_service": 0.0,
+          "burst": 0.5196722702467907,
+          "blocage": 0.0
+        },
+        {
+          "restaurants": 460,
+          "blocage_service": 1.6358242902240197e-07,
+          "burst": 0.5553774633384785,
+          "blocage": 8.253288811792167e-08
+        },
+        {
+          "restaurants": 480,
+          "blocage_service": 1.8047681818427922e-06,
+          "burst": 0.5929856373747538,
+          "blocage": 9.106507494418107e-07
+        },
+        {
+          "restaurants": 500,
+          "blocage_service": 5.2978700972847885e-06,
+          "burst": 0.6241929980560658,
+          "blocage": 2.6731244261135996e-06
+        },
+        {
+          "restaurants": 520,
+          "blocage_service": 2.060869404875149e-05,
+          "burst": 0.6611408613343012,
+          "blocage": 1.0398419644533855e-05
+        },
+        {
+          "restaurants": 540,
+          "blocage_service": 7.306006413158208e-05,
+          "burst": 0.6907519343224788,
+          "blocage": 3.686461503450542e-05
+        },
+        {
+          "restaurants": 560,
+          "blocage_service": 0.00015677867669618262,
+          "burst": 0.7116887616003468,
+          "blocage": 7.911543023008423e-05
+        },
+        {
+          "restaurants": 580,
+          "blocage_service": 0.0004228950843622637,
+          "burst": 0.7392425784823492,
+          "blocage": 0.00021339128243067558
+        },
+        {
+          "restaurants": 600,
+          "blocage_service": 0.0008231395140579637,
+          "burst": 0.7582640465960784,
+          "blocage": 0.0004153628431450543
+        },
+        {
+          "restaurants": 620,
+          "blocage_service": 0.0016168709467293998,
+          "burst": 0.778047709343749,
+          "blocage": 0.0008159184678217645
+        },
+        {
+          "restaurants": 640,
+          "blocage_service": 0.002772766351163685,
+          "burst": 0.794493056429583,
+          "blocage": 0.001399283947311971
+        },
+        {
+          "restaurants": 660,
+          "blocage_service": 0.004045879474256077,
+          "burst": 0.8063362289810218,
+          "blocage": 0.0020417920882033792
+        },
+        {
+          "restaurants": 680,
+          "blocage_service": 0.006098725090045528,
+          "burst": 0.8199453114979636,
+          "blocage": 0.003078087089839755
+        },
+        {
+          "restaurants": 700,
+          "blocage_service": 0.009029615539570716,
+          "burst": 0.8331141364311923,
+          "blocage": 0.004556982472614332
+        },
+        {
+          "restaurants": 720,
+          "blocage_service": 0.012761800968870597,
+          "burst": 0.8453668847506669,
+          "blocage": 0.006441151450174393
+        },
+        {
+          "restaurants": 740,
+          "blocage_service": 0.016917664796647233,
+          "burst": 0.8554868255443816,
+          "blocage": 0.00853934823083016
+        },
+        {
+          "restaurants": 760,
+          "blocage_service": 0.02215922730066208,
+          "burst": 0.8652044619308571,
+          "blocage": 0.01118767951926039
+        },
+        {
+          "restaurants": 780,
+          "blocage_service": 0.027639144287664997,
+          "burst": 0.8729813721514134,
+          "blocage": 0.013956969262050463
+        },
+        {
+          "restaurants": 800,
+          "blocage_service": 0.03381200973333658,
+          "burst": 0.8797580647414869,
+          "blocage": 0.017080583011437587
+        }
+      ]
+    }
+  }
+}

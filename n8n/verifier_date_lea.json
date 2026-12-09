@@ -1,0 +1,78 @@
+{
+  "name": "Vérifier date Léa",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "verifier-date",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "id": "bc076510-9ced-4ed3-91fc-eb5b3ebdf2a1",
+      "name": "Webhook"
+    },
+    {
+      "parameters": {
+        "jsCode": "const input = $input.first().json.body || {};\nconst date = String(input.date || '').trim();\nif (!/^\\d{4}-\\d{2}-\\d{2}$/.test(date)) {\n  return [{ json: { erreur: \"Format de date invalide, utilise AAAA-MM-JJ\" } }];\n}\nconst JOURS = ['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];\nconst MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];\nconst OUVERTURES_SPECIALES = ['2026-12-20','2026-12-21','2026-12-27','2026-12-28'];\nconst toDate = s => { const [y,m,j] = s.split('-').map(Number); return new Date(Date.UTC(y, m-1, j)); };\nconst iso = x => x.toISOString().slice(0,10);\nconst addDays = (x,n) => new Date(x.getTime() + n*86400000);\nconst libelle = x => `${JOURS[x.getUTCDay()]} ${x.getUTCDate()} ${MOIS[x.getUTCMonth()]} ${x.getUTCFullYear()}`;\nfunction paques(y) {\n  const a=y%19, b=Math.floor(y/100), c=y%100, d=Math.floor(b/4), e=b%4, f=Math.floor((b+8)/25), g=Math.floor((b-f+1)/3);\n  const h=(19*a+b-d-g+15)%30, i=Math.floor(c/4), k=c%4, l=(32+2*e+2*i-h-k)%7, m=Math.floor((a+11*h+22*l)/451);\n  const mois=Math.floor((h+l-7*m+114)/31), jour=((h+l-7*m+114)%31)+1;\n  return new Date(Date.UTC(y, mois-1, jour));\n}\nfunction feries(y) {\n  const p = paques(y);\n  return [`${y}-01-01`,`${y}-05-01`,`${y}-05-08`,`${y}-07-14`,`${y}-08-15`,`${y}-11-01`,`${y}-11-11`,`${y}-12-25`,\n          iso(addDays(p,1)), iso(addDays(p,39)), iso(addDays(p,50))];\n}\nfunction estOuvert(x) {\n  const j = x.getUTCDay();\n  if (j >= 2 && j <= 6) return true;\n  if (OUVERTURES_SPECIALES.includes(iso(x))) return true;\n  const demain = iso(addDays(x,1));\n  return feries(x.getUTCFullYear()).concat(feries(x.getUTCFullYear()+1)).includes(demain);\n}\nconst d = toDate(date);\nconst ouvert = estOuvert(d);\nlet suivant = addDays(d,1); while (!estOuvert(suivant)) suivant = addDays(suivant,1);\nlet precedent = addDays(d,-1); while (!estOuvert(precedent)) precedent = addDays(precedent,-1);\nconst aujourdhui = toDate(new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' }));\nreturn [{ json: {\n  date, jour: JOURS[d.getUTCDay()], libelle: libelle(d), ouvert, date_passee: d < aujourdhui,\n  jour_ouvert_precedent: libelle(precedent), jour_ouvert_suivant: libelle(suivant)\n} }];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "314286e1-2800-4ab8-a722-8e4a41e321e7",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        448,
+        0
+      ],
+      "id": "c263cbe3-31c0-4b80-9c22-c8202dcb7c40",
+      "name": "Respond to Webhook"
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "nodeGroups": [],
+  "tags": []
+}
