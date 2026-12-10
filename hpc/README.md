@@ -28,12 +28,30 @@ Le générateur aléatoire (xorshift64*, une graine splitmix64 par journée) est
 ## Lancer
 
 ```bash
-pip install numba matplotlib mpi4py mpich
+pip install -r requirements.txt
 python bench.py --rapide        # vérification en une minute
 python bench.py                 # mesures complètes, 5 à 10 minutes
-mpirun -n 4 python mpi_lea.py 300 20 40000
+python figure.py                # redessine la figure à partir du JSON, sans recalculer
+mpiexec -n 4 python mpi_lea.py 300 20 40000
 ```
 
 `bench.py` écrit `resultats_hpc.json` et `resultats_hpc.png` : accélération des versions, scalabilité forte avec ajustement d'Amdahl, scalabilité faible, et nombre maximal de restaurants par abonnement.
 
 Les notebooks GPU (dossier `notebooks/`) tournent sur Kaggle (accélérateur GPU T4 ou P100).
+
+Si plusieurs MPI sont installés (Open MPI de Homebrew et MPICH de pip, par exemple), lancer avec le `mpiexec` de la bibliothèque qu'utilise mpi4py. Sinon l'initialisation échoue avec « unsupported PMI version PMIx ». Avec MPICH installé par pip : `$(dirname $(which python))/mpiexec.hydra`.
+
+## Notebooks Kaggle (GPU)
+
+- `notebooks/01_cpu_contre_gpu.ipynb` : résultats identiques CPU et GPU, taille des blocs, CPU contre GPU selon la taille du problème, intervalles de confiance sur un million de journées.
+- `notebooks/02_optimisation_gpu.ipynb` : quatre optimisations mesurées une par une (jours regroupés par warp, tableau à la taille exacte, simple précision, deux GPU).
+
+Les deux sont enregistrés avec leurs sorties, exécutés sur 2 × Tesla T4.
+
+## Résultats
+
+- `resultats/resultats_hpc.json` et `.png` : bench complet sur Mac (4 cœurs performance + 4 efficacité).
+- `resultats/resultats_mpi_mac.txt` : MPI de 1 à 8 processus.
+- `resultats/gpu_optim.png`, `resultats/cpu_gpu.png` : figures des notebooks.
+
+Options GPU de `simuler_gpu` : `trier=True` (jours de même type dans un warp), `taille_exacte=True`, `fp32=True`. `simuler_multi_gpu` répartit les journées entre les GPU visibles.

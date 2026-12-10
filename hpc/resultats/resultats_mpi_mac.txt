@@ -1,0 +1,20 @@
+1 processus MPI | 300 restaurants | 20 lignes | 40000 journées
+appels simulés : 215 452 546
+appels perdus pendant le service : 29.803 %
+temps total : 33.50 s | calcul le plus long : 33.48 s | le plus court : 33.48 s | déséquilibre : 0.0 %
+2 processus MPI | 300 restaurants | 20 lignes | 40000 journées
+appels simulés : 215 452 546
+appels perdus pendant le service : 29.803 %
+temps total : 16.19 s | calcul le plus long : 16.19 s | le plus court : 16.10 s | déséquilibre : 0.5 %
+4 processus MPI | 300 restaurants | 20 lignes | 40000 journées
+appels simulés : 215 452 546
+appels perdus pendant le service : 29.803 %
+temps total : 11.23 s | calcul le plus long : 11.23 s | le plus court : 11.19 s | déséquilibre : 0.3 %
+6 processus MPI | 300 restaurants | 20 lignes | 40000 journées
+appels simulés : 215 452 546
+appels perdus pendant le service : 29.803 %
+temps total : 8.17 s | calcul le plus long : 8.16 s | le plus court : 8.07 s | déséquilibre : 1.1 %
+8 processus MPI | 300 restaurants | 20 lignes | 40000 journées
+appels simulés : 215 452 546
+appels perdus pendant le service : 29.803 %
+temps total : 6.40 s | calcul le plus long : 6.40 s | le plus court : 6.22 s | déséquilibre : 2.8 %
