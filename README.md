@@ -2,12 +2,12 @@
 
 Le soir, en plein service, personne ne peut décrocher le téléphone du restaurant. Les clients raccrochent et réservent ailleurs. Léa répond à leur place : elle prend la réservation, vérifie la date, respecte les règles de la maison et inscrit tout dans un Google Sheet.
 
-Je travaille le soir dans un bar à tapas de Perpignan, d'où l'idée. Je suis en Master 2 CHPS (Calcul Haute Performance et Simulation) à l'Université de Perpignan. Le projet a donc deux faces :
+Je travaille le soir aux Brunettes, un bar à tapas de Perpignan, d'où l'idée. Je suis en Master 2 CHPS (Calcul Haute Performance et Simulation) à l'Université de Perpignan. Le projet a donc deux faces :
 
 1. **L'agent** : un produit qui marche, évalué comme un système, avec des tests et des intervalles de confiance.
 2. **La simulation** : un modèle de files d'attente pour dimensionner l'installation, accéléré jusqu'à ×304 sur GPU.
 
-Le nom du restaurant, l'adresse et les numéros sont remplacés par des valeurs d'exemple.
+Le restaurant a donné son accord pour apparaître dans le projet. Les numéros de téléphone et les valeurs métier (capacité, horaires de test) sont des valeurs de simulation.
 
 ## Architecture
 
