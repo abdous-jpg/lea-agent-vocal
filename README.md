@@ -69,6 +69,20 @@ Le « burst » (dépassement facturé double) multiplie la capacité par 4 envir
 
 **Scalabilité sur un Mac à 4 cœurs performance et 4 cœurs efficacité** : ×3,74 sur 4 cœurs, ×5,98 sur 8. Un modèle à deux vitesses (4 cœurs + 0,51 × cœurs efficacité) décrit la courbe : un cœur efficacité vaut la moitié d'un cœur performance. Une hypothèse de déséquilibre de charge a été testée (ordonnancement dynamique) et rejetée par la mesure.
 
+**MPI sur le même Mac** (40 000 journées, 215 452 546 appels simulés) :
+
+| Processus | Temps | Accélération | Threads Numba, pour comparer |
+|---|---|---|---|
+| 1 | 31,4 s | ×1,0 | ×1,0 |
+| 2 | 16,2 s | ×1,94 | ×2,01 |
+| 4 | 9,3 s | ×3,38 | ×3,74 |
+| 6 | 7,0 s | ×4,50 | ×5,11 |
+| 8 | 6,4 s | ×4,95 | ×5,98 |
+
+Le nombre d'appels et la part des appels perdus (29,803 %) sont identiques de 1 à 8 processus. Le déséquilibre entre processus reste sous 3,4 % alors que les cœurs efficacité sont deux fois plus lents : macOS déplace les processus d'un type de cœur à l'autre. MPI reste 10 à 20 % derrière les threads à partir de 4 cœurs.
+
+Sur une machine qui a plusieurs MPI (par exemple Open MPI de Homebrew et MPICH de pip), il faut lancer avec le `mpiexec` de la bibliothèque utilisée par mpi4py, sinon l'initialisation échoue.
+
 ![Résultats HPC](hpc/resultats/resultats_hpc.png)
 
 **Optimisation GPU** (Kaggle, 2 × Tesla T4, 400 000 journées, comparé aux 4 cœurs CPU de la machine) :
@@ -100,7 +114,7 @@ cd hpc
 pip install -r requirements.txt
 python bench.py --rapide        # vérification en une minute
 python bench.py                 # mesures complètes
-mpirun -n 4 python mpi_lea.py 300 20 40000
+mpiexec -n 4 python mpi_lea.py 300 20 40000   # le mpiexec de la même bibliothèque que mpi4py
 ```
 
 Les notebooks GPU tournent sur Kaggle avec l'accélérateur GPU T4.
